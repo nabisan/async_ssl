@@ -1,0 +1,16 @@
+#+OPTIONS: ^:nil
+
+async_ssl: TLS client and server over async_unix, using rustls with the
+aws-lc-rs provider. Certificate chain and hostname are verified in the
+handshake. A TCP close without close_notify is reported as truncation.
+
+Architectures: x86_64, arm64. Linux and macOS.
+
+#+begin_src sh
+make check
+make bench
+make interop    # against openssl s_server and s_client
+make smoke      # https GET to test.deribit.com
+#+end_src
+
+MIT, see LICENSE.
