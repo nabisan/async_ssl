@@ -56,8 +56,10 @@ version = "0.1.0"
 dependencies = [
  "async_kernel",
  "async_unix",
+ "log_syntax",
  "rcgen",
  "rustls",
+ "thread_log",
  "time_ns",
  "webpki-roots",
 ]
@@ -243,6 +245,14 @@ name = "libc"
 version = "0.2.191"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
+
+[[package]]
+name = "log_syntax"
+version = "0.1.0"
+source = "git+https://github.com/nabisan/log_syntax?tag=v0.1.0#9cfd4e1021793742fe016d04ac974d2f197a85f0"
+dependencies = [
+ "time_ns",
+]
 
 [[package]]
 name = "memchr"
@@ -536,6 +546,15 @@ dependencies = [
  "proc-macro2",
  "quote",
  "syn 3.0.10",
+]
+
+[[package]]
+name = "thread_log"
+version = "0.1.0"
+source = "git+https://github.com/nabisan/thread_log?tag=v0.1.0#8ca5a95094bf889d6dd2fbc18e40c6e859715c74"
+dependencies = [
+ "log_syntax",
+ "time_ns",
 ]
 
 [[package]]

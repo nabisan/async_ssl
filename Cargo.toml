@@ -14,7 +14,9 @@ rustls = { version = "0.23", default-features = false, features = ["std", "aws_l
 webpki-roots = "1"
 
 [dev-dependencies]
+log_syntax = { git = "https://github.com/nabisan/log_syntax", tag = "v0.1.0" }
 rcgen = { version = "0.14", default-features = false, features = ["crypto", "aws_lc_rs", "pem"] }
+thread_log = { git = "https://github.com/nabisan/thread_log", tag = "v0.1.0" }
 
 [lints.rust]
 unsafe_code = "deny"
