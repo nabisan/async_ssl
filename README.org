@@ -4,7 +4,7 @@ async_ssl: TLS client and server over async_unix, using rustls with the
 aws-lc-rs provider. Certificate chain and hostname are verified in the
 handshake. A TCP close without close_notify is reported as truncation.
 
-Architectures: x86_64, arm64. Linux and macOS.
+Architectures: x86_64, arm64.
 
 #+begin_src sh
 make check
