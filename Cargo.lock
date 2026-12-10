@@ -52,7 +52,7 @@ dependencies = [
 
 [[package]]
 name = "async_ssl"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "async_kernel",
  "async_unix",
@@ -66,8 +66,8 @@ dependencies = [
 
 [[package]]
 name = "async_unix"
-version = "0.2.0"
-source = "git+https://github.com/nabisan/async_unix?tag=v0.2.0#81511bba410788e81db5a74084b7b10db5f0e222"
+version = "0.3.1"
+source = "git+https://github.com/nabisan/async_unix?tag=v0.3.1#59e476c04d94407e26d33f88d0c692ef8c928495"
 dependencies = [
  "async_kernel",
  "libc",

@@ -1,13 +1,13 @@
 [package]
 name = "async_ssl"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 rust-version = "1.99"
 license = "MIT"
 repository = "https://github.com/nabisan/async_ssl"
 
 [dependencies]
-async_unix = { git = "https://github.com/nabisan/async_unix", tag = "v0.2.0" }
+async_unix = { git = "https://github.com/nabisan/async_unix", tag = "v0.3.1" }
 async_kernel = { git = "https://github.com/nabisan/async_kernel", tag = "v0.3.0" }
 time_ns = { git = "https://github.com/nabisan/time_ns", tag = "v0.2.0" }
 rustls = { version = "0.23", default-features = false, features = ["std", "aws_lc_rs", "prefer-post-quantum", "tls12"] }
